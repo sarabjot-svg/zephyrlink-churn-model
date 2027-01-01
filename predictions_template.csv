@@ -1,0 +1,4 @@
+CustomerID,ChurnProbability,RiskBand,PredictedChurn
+EXAMPLE-1,0.82,High,Yes
+EXAMPLE-2,0.41,Medium,No
+EXAMPLE-3,0.07,Low,No
